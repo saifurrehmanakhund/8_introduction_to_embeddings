@@ -1,0 +1,14 @@
+[project]
+name = "8-introduction-to-embeddings"
+version = "0.1.0"
+description = "Tutorial notebooks for learning local LLM embeddings, recommendation, classification, and ChromaDB search"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "chromadb>=1.5.5",
+    "ipykernel>=7.2.0",
+    "jupyter>=1.1.1",
+    "numpy>=2.4.3",
+    "ollama>=0.6.1",
+    "scipy>=1.17.1",
+]
